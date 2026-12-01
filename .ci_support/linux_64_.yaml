@@ -28,6 +28,8 @@ glib:
 - '2'
 lcms2:
 - '2'
+libgbm:
+- '1.1'
 libjpeg_turbo:
 - '3'
 libpng:
